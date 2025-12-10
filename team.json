@@ -1,0 +1,56 @@
+[
+    {
+        "nome": "Gustavo Trindade",
+        "idade": "30 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º Período",
+        "foto": "fotos/gustavo.png",
+        "descricao": "Tech Leader e Desenvolvimento FullStack e Banco de Dados",
+        "linkedin": "https://www.linkedin.com/in/gustavo-trindade-9183072ab/"
+    },
+    {
+        "nome": "Mütter Mendes Espósito Nunes",
+        "idade": "19 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º período",
+        "foto": "fotos/mutter.jpg",
+        "descricao": "Desenvolvimento FullStack",
+        "linkedin": "https://www.linkedin.com/in/m%C3%BCttermendes?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    },
+    {
+        "nome": "Allan Victor Maia Lima",
+        "idade": "23 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º período",
+        "foto": "fotos/allan.jpg",
+        "descricao": "Documentação Parcial e Final",
+        "linkedin": "https://www.linkedin.com/in/allan-victor-a2905b2b8/"
+    },
+    {
+        "nome": "Hugo Machado Ramos",
+        "idade": "19 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º período",
+        "foto": "fotos/hugo.jpg",
+        "descricao": "Desenvolvimento Backend",
+        "linkedin": "https://www.linkedin.com/in/hugo-ramos-a9b813303?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    },
+    {
+        "nome": "Caio Mendonça Almeida",
+        "idade": "23 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º período",
+        "foto": "fotos/caio.jpg",
+        "descricao": "Desenvolvimento FullStack",
+        "linkedin": "https://www.linkedin.com/in/caio-almeida-mendonca?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+    },
+    {
+        "nome": "Nalanda Reis Barbosa",
+        "idade": "19 anos",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "periodo": "4º Período",
+        "foto": "fotos/nalanda.png",
+        "descricao": "Documentação Parcial e Final",
+        "linkedin": "https://www.linkedin.com/in/nalanda-reis-barbosa-64823b272/"
+    }
+]
